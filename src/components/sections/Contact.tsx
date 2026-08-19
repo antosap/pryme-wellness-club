@@ -18,7 +18,7 @@ export function Contact() {
         </Reveal>
         <Reveal className="contact-copy" delay={150}>
           <p>Il primo passo è una conversazione. Raccontaci dove sei e dove vuoi arrivare.</p>
-          <Button href={`mailto:${club.email}`}>Book a private visit</Button>
+          <Button href="https://skipres.com/prymewellnessclub">Prenota un appuntamento</Button>
           <div className="contact-links">
             <a href={`mailto:${club.email}`}><Mail size={17} />{club.email}</a>
             <a href={`tel:${club.phone.replace(/\s/g, "")}`}><Phone size={17} />{club.phone}</a>
